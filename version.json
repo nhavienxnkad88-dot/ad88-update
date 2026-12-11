@@ -1,9 +1,9 @@
 {
-  "version": "1.4.268",
-  "zip": "ad88-1.4.268.zip",
-  "sha256": "771bbadbd9323f896b8ef59f510323108ec789ef1d6ce78533068cf60a37c12c",
-  "size": 3043706,
-  "notes": "Sau khi Tự F5 mà BO nhảy sang trang Thông tin, Tool tự quay về trang Quản lý rút tiền và chạy lại.",
-  "date": "2026-12-11T04:06:04.222Z",
-  "sig": "NbVjyELCXaKw-tBeSSCD2vPwG4GPu4Z3Za3ofSODUwS6o6mTHJKzBFVeM3AS_hqPr_0Yl94kyIjpndr38dC8CQ"
+  "version": "1.4.269",
+  "zip": "ad88-1.4.269.zip",
+  "sha256": "1bf12d71c3701d50be1c955330b637f58e5a22fb413b9709acf386ad1c991f5a",
+  "size": 3044241,
+  "notes": "Sau Tự F5: tự bấm thẻ Quản lý rút tiền rồi mục Thanh toán tài chính để quay về và chạy lại.",
+  "date": "2026-12-11T04:13:33.220Z",
+  "sig": "bp_0pf6mEhfHTM13IvJ0ZsOBfG-mmV_mZEipG2X-30_MpyAaxQkRpDZZ7F37NAy3xn1zzPD5cUCS3JuAftSiDw"
 }
