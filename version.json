@@ -1,9 +1,9 @@
 {
-  "version": "1.4.267",
-  "zip": "ad88-1.4.267.zip",
-  "sha256": "af28f6454ef17831dadfc618e51946c91a1a26de3ba0c6bb004b22f4c2551723",
-  "size": 3042318,
-  "notes": "Không còn giữ đơn treo khóa: đơn Tool đang giữ mà chưa đẩy nhà thứ 3 sẽ được nhận lại xử lý tiếp hoặc mở khóa trả đơn.",
-  "date": "2026-12-07T05:55:50.195Z",
-  "sig": "HscSkZMLMCaHchP-WqOD8eI9SYBirDn3ISqEO5UgmcVSrqIR4SJhwZ3UxbNKFY7goW7QPe0iIYSaepWw4_vdZw"
+  "version": "1.4.268",
+  "zip": "ad88-1.4.268.zip",
+  "sha256": "771bbadbd9323f896b8ef59f510323108ec789ef1d6ce78533068cf60a37c12c",
+  "size": 3043706,
+  "notes": "Sau khi Tự F5 mà BO nhảy sang trang Thông tin, Tool tự quay về trang Quản lý rút tiền và chạy lại.",
+  "date": "2026-12-11T04:06:04.222Z",
+  "sig": "NbVjyELCXaKw-tBeSSCD2vPwG4GPu4Z3Za3ofSODUwS6o6mTHJKzBFVeM3AS_hqPr_0Yl94kyIjpndr38dC8CQ"
 }
