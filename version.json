@@ -1,9 +1,9 @@
 {
-  "version": "1.4.269",
-  "zip": "ad88-1.4.269.zip",
-  "sha256": "1bf12d71c3701d50be1c955330b637f58e5a22fb413b9709acf386ad1c991f5a",
-  "size": 3044241,
-  "notes": "Sau Tự F5: tự bấm thẻ Quản lý rút tiền rồi mục Thanh toán tài chính để quay về và chạy lại.",
-  "date": "2026-12-11T04:13:33.220Z",
-  "sig": "bp_0pf6mEhfHTM13IvJ0ZsOBfG-mmV_mZEipG2X-30_MpyAaxQkRpDZZ7F37NAy3xn1zzPD5cUCS3JuAftSiDw"
+  "version": "1.4.270",
+  "zip": "ad88-1.4.270.zip",
+  "sha256": "8ba33e948d3443eb9d2f2dd80dc946fe83257f7fc24e7e1d1ef28c1936c0ee58",
+  "size": 3047243,
+  "notes": "Tự nhận nhà thứ 3 mới trong BO; mặc định VND 50.000–19.999.999, USDT 5–1.000.",
+  "date": "2026-12-19T05:45:35.687Z",
+  "sig": "hIXGiT_0HUqrGN_ZHN868CxlWWI-WVZOr5Jipl7Bnjn7oPsBWh7dZN2mrhack70TcO2QKT-C7FDqcHFfn1rR0w"
 }
