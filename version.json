@@ -1,9 +1,9 @@
 {
-  "version": "1.4.270",
-  "zip": "ad88-1.4.270.zip",
-  "sha256": "8ba33e948d3443eb9d2f2dd80dc946fe83257f7fc24e7e1d1ef28c1936c0ee58",
-  "size": 3047243,
-  "notes": "Tự nhận nhà thứ 3 mới trong BO; mặc định VND 50.000–19.999.999, USDT 5–1.000.",
-  "date": "2026-12-19T05:45:35.687Z",
-  "sig": "hIXGiT_0HUqrGN_ZHN868CxlWWI-WVZOr5Jipl7Bnjn7oPsBWh7dZN2mrhack70TcO2QKT-C7FDqcHFfn1rR0w"
+  "version": "1.4.271",
+  "zip": "ad88-1.4.271.zip",
+  "sha256": "816f8b679ea19d392bf6ab4bfe59705235f85c4884b916506358f980de907880",
+  "size": 3048234,
+  "notes": "Nạp đủ 29 nhà thứ 3 theo BO; mặc định VND 50.000–19.999.999, USDT 5–1.000.",
+  "date": "2026-12-19T06:19:33.243Z",
+  "sig": "wHByyQadK08hEgHwIeEsB9rHCcyg9qQrY9ctkCkhSG-MJb2ZGu50Ev9TWyHiKgMG5-NGuQSGYvy-L7IZk7T2WQ"
 }
