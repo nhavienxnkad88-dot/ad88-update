@@ -1,9 +1,9 @@
 {
-  "version": "1.4.1",
-  "zip": "ad88-suaten-1.4.1.zip",
-  "sha256": "93f73b6ea4449cdba55496413cae12d98fdb7b0872999b58abf10f81133072d0",
-  "size": 54768,
-  "notes": "Cài nhiều máy không gửi trùng lệnh sửa tên.",
-  "date": "2026-12-20T15:10:19.815Z",
-  "sig": "vAh2IlYXw-bh0EkGdYPmjgEIrIDs6rQKvxBIFggTxnFd5qF-p8yWNqPR7SNa2W3Mez1NqrtPyk1ERxxuhi9atA"
+  "version": "1.4.2",
+  "zip": "ad88-suaten-1.4.2.zip",
+  "sha256": "9cbe5e84d96454646f8b1c5f39c29655c24b04fbece2703f0fc22a40a066043a",
+  "size": 55151,
+  "notes": "Bắt cả đơn đã qua Kiểm soát rủi ro.",
+  "date": "2026-12-20T15:21:03.293Z",
+  "sig": "sNLSYmOvhnDqNz7LhMo6gH1HSiAsQeklWjvGLvaoxavrmmtrMYXxjeW8QQUsdvSA2QlHk87o7SmhqAWjqv1XFg"
 }
