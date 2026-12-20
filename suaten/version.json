@@ -1,9 +1,9 @@
 {
-  "version": "1.4.2",
-  "zip": "ad88-suaten-1.4.2.zip",
-  "sha256": "9cbe5e84d96454646f8b1c5f39c29655c24b04fbece2703f0fc22a40a066043a",
-  "size": 55151,
-  "notes": "Bắt cả đơn đã qua Kiểm soát rủi ro.",
-  "date": "2026-12-20T15:21:03.293Z",
-  "sig": "sNLSYmOvhnDqNz7LhMo6gH1HSiAsQeklWjvGLvaoxavrmmtrMYXxjeW8QQUsdvSA2QlHk87o7SmhqAWjqv1XFg"
+  "version": "1.4.3",
+  "zip": "ad88-suaten-1.4.3.zip",
+  "sha256": "f2f6de635bcfd2f28cea1ea39181501c852e68d6a766744c748b942aa448110a",
+  "size": 55309,
+  "notes": "Thêm nút Cập nhật; bắt cả đơn đã qua Kiểm soát rủi ro.",
+  "date": "2026-12-20T15:25:56.464Z",
+  "sig": "XQSMx3dyrxNLsEjcZWa5Ohr9563AKVhjFJ8hWiyJ1CRjIEbbTbwJelkFvifOG8EFcoeycgZuAWT86vf3-FRRRw"
 }
