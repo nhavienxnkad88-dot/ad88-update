@@ -1,9 +1,9 @@
 {
-  "version": "1.4.275",
-  "zip": "ad88-1.4.275.zip",
-  "sha256": "0ffdfb50e855e4ed09a183d707b3f5159173c1442f05594632f849f75c225d97",
-  "size": 3049799,
-  "notes": "VIKKI by HDBank: tra theo HDBank; không tra được thì báo vàng, không trả đơn oan.",
-  "date": "2026-12-21T11:51:00.617Z",
-  "sig": "C8hbfAY8AwAdjMm-NafGNDIpVSRsPNAs934BWGprU6m8aRqU6Sr4AfTG63Vhmu-6F6XIF7GpOtxG-vr-pGWeQw"
+  "version": "1.4.276",
+  "zip": "ad88-1.4.276.zip",
+  "sha256": "a5f1ccfed95c74f30215bbfa516dd726eb23ca23985e66abade71698c5eddfc8",
+  "size": 3049661,
+  "notes": "Vikki by HDBank tra đúng ngân hàng Vikki by HDBank (963311), không tra theo HDBank; không trả đơn oan.",
+  "date": "2026-12-21T11:53:07.761Z",
+  "sig": "7PBquv2c5ZQ7aM_81DLaMOrdWgC9Z5ifPuvl6u6VXDue_rxQyaIJL2K_rFre3fRATLeXuH_R_TU-1anpEJkQTA"
 }
