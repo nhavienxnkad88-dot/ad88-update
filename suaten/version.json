@@ -1,9 +1,9 @@
 {
-  "version": "1.4.9",
-  "zip": "ad88-suaten-1.4.9.zip",
-  "sha256": "2a9110fc47644adf5ddfbc0c5322d673332016d948765aed5307e4a80a83bc29",
-  "size": 60459,
-  "notes": "Nhẹ hơn: Lệnh rút tiền đọc 1 phút/lần, 30 phút gần nhất.",
-  "date": "2026-12-21T03:38:48.302Z",
-  "sig": "75Jonhpzw1ME3hz_5HSQgZBAHxVqLU4_GE0Lrowd8EPtUUY_Ijhs8IzTRLvzr9dgl0NjeuyGkVEpHM-3k49V7g"
+  "version": "1.5.0",
+  "zip": "ad88-suaten-1.5.0.zip",
+  "sha256": "6ca6afca037d738c5608c5c2a20f4f687dbcae2c7f276a3db058805794378ce1",
+  "size": 61131,
+  "notes": "Ô trạng thái chạy liên tục mã đơn đang đọc.",
+  "date": "2026-12-21T03:55:30.606Z",
+  "sig": "IbbN95ygH5mEiMJrS3VIXuFrF1BUvbKvsIsGDSwC3SB8J0KQWzBkTwt0jiR0ko4crknEYWePML8zpjj8ktFRiA"
 }
