@@ -1,9 +1,9 @@
 {
-  "version": "1.4.274",
-  "zip": "ad88-1.4.274.zip",
-  "sha256": "2d33512d08151ee28415abee95f1df73ca0aa733f90601c9786e9ea3094d2284",
-  "size": 3049136,
-  "notes": "Gỡ quy tắc VIKKI (trở lại như 1.4.272).",
-  "date": "2026-12-21T08:19:15.275Z",
-  "sig": "iyMpyfeM13kmmr1N3KMVtzQgt8GM4MFV8ppme_7VXb1typmqli-ZjFxpmTrRLkbCmDwoQNAmnm_LNGvMOgtKcA"
+  "version": "1.4.275",
+  "zip": "ad88-1.4.275.zip",
+  "sha256": "0ffdfb50e855e4ed09a183d707b3f5159173c1442f05594632f849f75c225d97",
+  "size": 3049799,
+  "notes": "VIKKI by HDBank: tra theo HDBank; không tra được thì báo vàng, không trả đơn oan.",
+  "date": "2026-12-21T11:51:00.617Z",
+  "sig": "C8hbfAY8AwAdjMm-NafGNDIpVSRsPNAs934BWGprU6m8aRqU6Sr4AfTG63Vhmu-6F6XIF7GpOtxG-vr-pGWeQw"
 }
