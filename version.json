@@ -1,9 +1,9 @@
 {
-  "version": "1.4.272",
-  "zip": "ad88-1.4.272.zip",
-  "sha256": "f18132080f4e546c379a9bcc844d981b51b7a69d63735eff3e8ebac85493ff68",
-  "size": 3049136,
-  "notes": "API check lỗi → tự tra trên web VietinBank thay vì báo vàng.",
-  "date": "2026-12-19T08:40:48.201Z",
-  "sig": "k1vyD13PP1D24h9gZ4fKi5DzraImEZEC2VZCVx_4ymDYPKQuhspb6nhyq-RRvrsg6cR-XPJLccEhx7JAPU06OQ"
+  "version": "1.4.273",
+  "zip": "ad88-1.4.273.zip",
+  "sha256": "1d8fbc1567c0fc7883bdf5b30ca5f8ef5abc428066ba2acf2024b4486b8141d0",
+  "size": 3049995,
+  "notes": "VIKKI: STK 11 số đầu 010/011 → trả đơn note bảo trì; STK 9 số chọn VIKKI BANK → trả đơn, note liên kết lại VIKKI BY HDBANK.",
+  "date": "2026-12-21T07:39:32.938Z",
+  "sig": "SK1AUPr0vOgVYO442YyccL8JD8vwhSSI-MbWsLopM3E9s0zqZk_BB9wewWPj_nUs6HPjCD2VSHtHf1G_DmxSmw"
 }
