@@ -1,9 +1,9 @@
 {
-  "version": "1.4.279",
-  "zip": "ad88-1.4.279.zip",
-  "sha256": "0f766cdf04588114d43c55fb712d28d5151802d7d49f5efdee7407c9a9757321",
-  "size": 3049976,
-  "notes": "VIKKI (mã BO VNDVIKKIDONGA): STK 11 số đầu 010/011 → tra Vikki Bank; còn lại → tra Vikki by HDBank.",
-  "date": "2026-12-21T12:22:07.179Z",
-  "sig": "v-EJcx9hFjhrFzt4bAr1vkO1GHfnGb5bkkc1d2dcU7kQaiIYzh-7NbQsGjzHJMCGR-dyGrCszDJPzbrTirFs0w"
+  "version": "1.4.280",
+  "zip": "ad88-1.4.280.zip",
+  "sha256": "67a8894b92852fe5757c9aa061a04458e1273a376fa4df8f09ee73a923fd36c5",
+  "size": 3050052,
+  "notes": "Check đơn xuất: không báo đỏ ngân hàng khi API ghi Vikki Bank cho đơn Vikki by HDBank.",
+  "date": "2026-12-21T12:27:23.054Z",
+  "sig": "eblZd2mMgTN0MwCQO8SLBIDSblxEwYkBuPekrXtkPbK57zyjA5si55-zs_21nfNrWtFQ60ty7kNJoYbx9Ku6uw"
 }
