@@ -1,9 +1,9 @@
 {
-  "version": "1.5.1",
-  "zip": "ad88-suaten-1.5.1.zip",
-  "sha256": "182e2f6bb5812359071e1bbbe376d2d0b0ae0aa31f3429d84f74c370c979a246",
-  "size": 61198,
-  "notes": "Khung tiện ích gọn, lăn chuột xem thêm.",
-  "date": "2026-12-21T03:59:24.724Z",
-  "sig": "wBS4tuMRn8ZHxea1gYBN4sCfg-75OHkRQpOXFv8ZxcLMhaH5GkZEFJub0Ag67zpYuCa3Pku97Dt0h4gcE_TjWg"
+  "version": "1.5.2",
+  "zip": "ad88-suaten-1.5.2.zip",
+  "sha256": "3ffd94cfc2f660300d813dbd4b6e699836bf19a1dad2c649382a3a3fe9e33c1c",
+  "size": 61225,
+  "notes": "Lịch sử lưu 30 dòng.",
+  "date": "2026-12-21T04:02:15.774Z",
+  "sig": "4PCX4lRxtXu9_UJvJxbSc1eFZlKllREc3iLf9OEuzWkOBUUrknZkCoB4S06dJ65l6JIFCYekcbDV789DPpkD9w"
 }
