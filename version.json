@@ -1,9 +1,9 @@
 {
-  "version": "1.4.273",
-  "zip": "ad88-1.4.273.zip",
-  "sha256": "1d8fbc1567c0fc7883bdf5b30ca5f8ef5abc428066ba2acf2024b4486b8141d0",
-  "size": 3049995,
-  "notes": "VIKKI: STK 11 số đầu 010/011 → trả đơn note bảo trì; STK 9 số chọn VIKKI BANK → trả đơn, note liên kết lại VIKKI BY HDBANK.",
-  "date": "2026-12-21T07:39:32.938Z",
-  "sig": "SK1AUPr0vOgVYO442YyccL8JD8vwhSSI-MbWsLopM3E9s0zqZk_BB9wewWPj_nUs6HPjCD2VSHtHf1G_DmxSmw"
+  "version": "1.4.274",
+  "zip": "ad88-1.4.274.zip",
+  "sha256": "2d33512d08151ee28415abee95f1df73ca0aa733f90601c9786e9ea3094d2284",
+  "size": 3049136,
+  "notes": "Gỡ quy tắc VIKKI (trở lại như 1.4.272).",
+  "date": "2026-12-21T08:19:15.275Z",
+  "sig": "iyMpyfeM13kmmr1N3KMVtzQgt8GM4MFV8ppme_7VXb1typmqli-ZjFxpmTrRLkbCmDwoQNAmnm_LNGvMOgtKcA"
 }
