@@ -1,9 +1,9 @@
 {
-  "version": "1.4.7",
-  "zip": "ad88-suaten-1.4.7.zip",
-  "sha256": "2d4eca5d058f234d7b2e1e7adbb41084fb57ed39f417f7b995b2b9b85fb073b3",
-  "size": 59695,
-  "notes": "Cập nhật xong tự chạy trên tab BO đang mở, không cần F5.",
-  "date": "2026-12-21T03:20:47.819Z",
-  "sig": "nuOdcBeso4DM7CNyRG9ofp7ihZO6LBb0vvFjFsQm81lXF5SxTvigCvYyoPizruRqCuxxPht3VKeaomM3BkBmvw"
+  "version": "1.4.8",
+  "zip": "ad88-suaten-1.4.8.zip",
+  "sha256": "d0c6b05ca1e9597437a7d630c24f0111d1f096f72a975ddb1e9968750cb42464",
+  "size": 60274,
+  "notes": "Không còn bị đứng; tự chạy lại trên tab BO khi ngừng quét.",
+  "date": "2026-12-21T03:30:53.904Z",
+  "sig": "WxoomLbj4mntf-oRBeJ9VuoSLw6zONHNtFggYtegSupbQ3iQMb3vKPt35y5YxTB0HvOM3TETCKBLj3NqfskJOQ"
 }
