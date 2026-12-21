@@ -1,9 +1,9 @@
 {
-  "version": "1.4.3",
-  "zip": "ad88-suaten-1.4.3.zip",
-  "sha256": "f2f6de635bcfd2f28cea1ea39181501c852e68d6a766744c748b942aa448110a",
-  "size": 55309,
-  "notes": "Thêm nút Cập nhật; bắt cả đơn đã qua Kiểm soát rủi ro.",
-  "date": "2026-12-20T15:25:56.464Z",
-  "sig": "XQSMx3dyrxNLsEjcZWa5Ohr9563AKVhjFJ8hWiyJ1CRjIEbbTbwJelkFvifOG8EFcoeycgZuAWT86vf3-FRRRw"
+  "version": "1.4.4",
+  "zip": "ad88-suaten-1.4.4.zip",
+  "sha256": "c7a586d6a8e235101315d725674cc4ce9bc58bf64caaf034eab3db8a68236f75",
+  "size": 56304,
+  "notes": "Hiện trạng thái quét; sửa lỗi tab BO cũ làm ngừng quét.",
+  "date": "2026-12-21T03:08:39.626Z",
+  "sig": "oAOv18U37ZDf6OM8B3GQ54lp0kEQZb6-YoK2NvqZYCd47Fbh-MjgDdFoeIYUGz6WvIQ7e5F43MCoJreelg_7pg"
 }
