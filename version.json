@@ -1,9 +1,9 @@
 {
-  "version": "1.4.278",
-  "zip": "ad88-1.4.278.zip",
-  "sha256": "028da9a670e63cec5c0af77ab99758467efdd0be33f2096f0503b605d73326ee",
-  "size": 3049748,
-  "notes": "Nhận lựa chọn ngân hàng mới 'Vikki HD' trên BO là Vikki by HDBank.",
-  "date": "2026-12-21T12:15:32.891Z",
-  "sig": "GTadz8tqTqBGJDn-FBn3ZayT2WBjdTISuggs595qTqDOVL2EhczK1kjdKCgiLELqv2WLiJaN0pNhUDdplT-lZQ"
+  "version": "1.4.279",
+  "zip": "ad88-1.4.279.zip",
+  "sha256": "0f766cdf04588114d43c55fb712d28d5151802d7d49f5efdee7407c9a9757321",
+  "size": 3049976,
+  "notes": "VIKKI (mã BO VNDVIKKIDONGA): STK 11 số đầu 010/011 → tra Vikki Bank; còn lại → tra Vikki by HDBank.",
+  "date": "2026-12-21T12:22:07.179Z",
+  "sig": "v-EJcx9hFjhrFzt4bAr1vkO1GHfnGb5bkkc1d2dcU7kQaiIYzh-7NbQsGjzHJMCGR-dyGrCszDJPzbrTirFs0w"
 }
