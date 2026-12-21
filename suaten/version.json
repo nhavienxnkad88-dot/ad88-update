@@ -1,9 +1,9 @@
 {
-  "version": "1.4.5",
-  "zip": "ad88-suaten-1.4.5.zip",
-  "sha256": "cfbfa742c5868ebd815b96aa0222bee08db9a11a8a85736c5f911fbd263c7f13",
-  "size": 56865,
-  "notes": "Tab BO để nền vẫn quét đều 10 giây/lần.",
-  "date": "2026-12-21T03:12:06.773Z",
-  "sig": "EIjRC1ilditykvssxLclkUXu1pjXG14sjMzFZI8kti3z_UkGWGAPPl887oZtcQqK8ampgnlI5WPEdCdLXU3lQA"
+  "version": "1.4.6",
+  "zip": "ad88-suaten-1.4.6.zip",
+  "sha256": "b567c1537ca22660c75664f523cd37947b98748adad296cb8a7ce1b35b763fb6",
+  "size": 59475,
+  "notes": "Cập nhật gọn trong khung tiện ích, không mở tab mới.",
+  "date": "2026-12-21T03:17:16.235Z",
+  "sig": "ypOT2zkCSDKRcmxtVOf9PCzYbXSkIAF33KdF_ywa7gCIu75eG5LUDPGspl5ojC3tDNVzGmCCQfZ1Nqwl7ykOZQ"
 }
