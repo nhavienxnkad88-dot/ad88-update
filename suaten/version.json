@@ -1,9 +1,9 @@
 {
-  "version": "1.5.3",
-  "zip": "ad88-suaten-1.5.3.zip",
-  "sha256": "f6edce059666a71ac48d79d688c51e5ac686a224cde6b8ec65b0ff3ba9b2716e",
-  "size": 62269,
-  "notes": "Tab Lịch sử, màu mới, báo đỏ khi sai tên ngân hàng.",
-  "date": "2026-12-21T04:17:38.850Z",
-  "sig": "nXND5Irk_kaVr1yO8gvV7QBhIuphV_727RSZ_FgxZGXUxyRdjUTtpDjszEY75rQKFShp81cZrH2AaiFW_6qb4Q"
+  "version": "1.5.4",
+  "zip": "ad88-suaten-1.5.4.zip",
+  "sha256": "62728530ef8ebe08176ae3529adba318dd52e2985489272b5ca6e7fd9fcfe08b",
+  "size": 62832,
+  "notes": "Chống sót đơn.",
+  "date": "2026-12-21T04:48:25.603Z",
+  "sig": "VJ9kCD1DJJ_VO0CsE_3m9-DuTEABnrYIs24zThcKumHhhK2it5Oo2oqLb7ZuIx6Y76ZwoFmr8eGJtlihs535bw"
 }
