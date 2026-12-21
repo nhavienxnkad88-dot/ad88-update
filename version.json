@@ -1,9 +1,9 @@
 {
-  "version": "1.4.276",
-  "zip": "ad88-1.4.276.zip",
-  "sha256": "a5f1ccfed95c74f30215bbfa516dd726eb23ca23985e66abade71698c5eddfc8",
-  "size": 3049661,
-  "notes": "Vikki by HDBank tra đúng ngân hàng Vikki by HDBank (963311), không tra theo HDBank; không trả đơn oan.",
-  "date": "2026-12-21T11:53:07.761Z",
-  "sig": "7PBquv2c5ZQ7aM_81DLaMOrdWgC9Z5ifPuvl6u6VXDue_rxQyaIJL2K_rFre3fRATLeXuH_R_TU-1anpEJkQTA"
+  "version": "1.4.277",
+  "zip": "ad88-1.4.277.zip",
+  "sha256": "6d79925a494212af248fab40a8b71bfe50746488df60cf27d0fba2eed09503df",
+  "size": 3049740,
+  "notes": "Vikki by HDBank là ngân hàng riêng: hiển thị và tra đúng Vikki by HDBank ở mọi chỗ (cả Check đơn xuất).",
+  "date": "2026-12-21T11:58:15.938Z",
+  "sig": "ERwgN2YAano6bHm5T3PRRnRcsbA7oZasdROAOu4y1IU28RCXx8D0vtHKGKmEKBj1PbKbXNrdiaSZ306FXCLsMA"
 }
