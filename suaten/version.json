@@ -1,9 +1,9 @@
 {
-  "version": "1.5.2",
-  "zip": "ad88-suaten-1.5.2.zip",
-  "sha256": "3ffd94cfc2f660300d813dbd4b6e699836bf19a1dad2c649382a3a3fe9e33c1c",
-  "size": 61225,
-  "notes": "Lịch sử lưu 30 dòng.",
-  "date": "2026-12-21T04:02:15.774Z",
-  "sig": "4PCX4lRxtXu9_UJvJxbSc1eFZlKllREc3iLf9OEuzWkOBUUrknZkCoB4S06dJ65l6JIFCYekcbDV789DPpkD9w"
+  "version": "1.5.3",
+  "zip": "ad88-suaten-1.5.3.zip",
+  "sha256": "f6edce059666a71ac48d79d688c51e5ac686a224cde6b8ec65b0ff3ba9b2716e",
+  "size": 62269,
+  "notes": "Tab Lịch sử, màu mới, báo đỏ khi sai tên ngân hàng.",
+  "date": "2026-12-21T04:17:38.850Z",
+  "sig": "nXND5Irk_kaVr1yO8gvV7QBhIuphV_727RSZ_FgxZGXUxyRdjUTtpDjszEY75rQKFShp81cZrH2AaiFW_6qb4Q"
 }
