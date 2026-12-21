@@ -1,9 +1,9 @@
 {
-  "version": "1.4.277",
-  "zip": "ad88-1.4.277.zip",
-  "sha256": "6d79925a494212af248fab40a8b71bfe50746488df60cf27d0fba2eed09503df",
-  "size": 3049740,
-  "notes": "Vikki by HDBank là ngân hàng riêng: hiển thị và tra đúng Vikki by HDBank ở mọi chỗ (cả Check đơn xuất).",
-  "date": "2026-12-21T11:58:15.938Z",
-  "sig": "ERwgN2YAano6bHm5T3PRRnRcsbA7oZasdROAOu4y1IU28RCXx8D0vtHKGKmEKBj1PbKbXNrdiaSZ306FXCLsMA"
+  "version": "1.4.278",
+  "zip": "ad88-1.4.278.zip",
+  "sha256": "028da9a670e63cec5c0af77ab99758467efdd0be33f2096f0503b605d73326ee",
+  "size": 3049748,
+  "notes": "Nhận lựa chọn ngân hàng mới 'Vikki HD' trên BO là Vikki by HDBank.",
+  "date": "2026-12-21T12:15:32.891Z",
+  "sig": "GTadz8tqTqBGJDn-FBn3ZayT2WBjdTISuggs595qTqDOVL2EhczK1kjdKCgiLELqv2WLiJaN0pNhUDdplT-lZQ"
 }
