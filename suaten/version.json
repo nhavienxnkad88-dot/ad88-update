@@ -1,9 +1,9 @@
 {
-  "version": "1.5.4",
-  "zip": "ad88-suaten-1.5.4.zip",
-  "sha256": "62728530ef8ebe08176ae3529adba318dd52e2985489272b5ca6e7fd9fcfe08b",
-  "size": 62832,
-  "notes": "Chống sót đơn.",
-  "date": "2026-12-21T04:48:25.603Z",
-  "sig": "VJ9kCD1DJJ_VO0CsE_3m9-DuTEABnrYIs24zThcKumHhhK2it5Oo2oqLb7ZuIx6Y76ZwoFmr8eGJtlihs535bw"
+  "version": "1.5.5",
+  "zip": "ad88-suaten-1.5.5.zip",
+  "sha256": "b22be6b01b4b1e5a60f1c2bba673f6aa4b3e06c9acf5519ce16714a6295b8b08",
+  "size": 63204,
+  "notes": "Chống gửi 2 lần.",
+  "date": "2026-12-21T06:51:22.456Z",
+  "sig": "jbVE4GXNJUnW6DaxcIQYwPKhOrvoI9HolkGD6as9MrG20jIres9TK58yVMjV6pkv3cbDOce_mRSMjhwK-dYhLQ"
 }
