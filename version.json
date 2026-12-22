@@ -1,9 +1,9 @@
 {
-  "version": "1.4.282",
-  "zip": "ad88-1.4.282.zip",
-  "sha256": "15ddea6786d9488e200d2c54ecda700c7424983b70f43d59ca0b51349774a623",
-  "size": 3051234,
-  "notes": "Check thông tin / Check đơn xuất đọc lại được BO sau khi BO đổi cách lưu đăng nhập.",
-  "date": "2026-12-22T10:56:30.153Z",
-  "sig": "9ZuQFQ9wHdEI9vjYEv8V99TUrM1Bvpbe_xbCWpIlIMIqb3AcHPwQhW0aoVltzRN3PGxsLsek9JL1gfKwS1IVgw"
+  "version": "1.4.283",
+  "zip": "ad88-1.4.283.zip",
+  "sha256": "fa68ad5c127b82ee4052c2981e166af26b44d719129a2259a97690dd6b780cf5",
+  "size": 3052002,
+  "notes": "Trang BO tải lại xong, Tool tự chọn lại Làm mới sau mỗi 15 giây.",
+  "date": "2026-12-22T12:35:54.648Z",
+  "sig": "UEbQbZ8fgIVjVDQzj7c9juwODaserK5GY0Epn1YdFrRfqsX_pw9o4EXpGgOYHox7UI5HDKO0tVrQGtOauYnp6w"
 }
