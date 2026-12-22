@@ -1,9 +1,9 @@
 {
-  "version": "1.5.7",
-  "zip": "ad88-suaten-1.5.7.zip",
-  "sha256": "3e72e634f4fa26bbb408e55919efdd405a2f54b69fba1f6450cdd104d7a46aa1",
-  "size": 65078,
-  "notes": "Đọc nhóm Lark chống gửi trùng, đi theo Cập nhật.",
-  "date": "2026-12-22T04:13:46.983Z",
-  "sig": "MGbLDbp254BAY8MnMrF-ZEa9DkdtnxptIl6s1NLPYajqfDvaQJHCjhYLOhAdJ3b0ybD_Kz8rwnj2HcsoOlMDfw"
+  "version": "1.5.8",
+  "zip": "ad88-suaten-1.5.8.zip",
+  "sha256": "39b35233cd820010aadc653eb854f9e31c4be0919d017dfac408eb2907342ece",
+  "size": 65328,
+  "notes": "Đọc lại được BO sau khi BO đổi cách lưu đăng nhập.",
+  "date": "2026-12-22T10:56:29.995Z",
+  "sig": "aA1gkQG9Mmlr81tLrUzdKIm32JvIlraM54ogUcokAwiXxE-k9rxUCoTyO7cyNeuBkPkk1hfnjwCH2pH3OfwvjA"
 }
