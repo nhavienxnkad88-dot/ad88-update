@@ -1,9 +1,9 @@
 {
-  "version": "1.4.280",
-  "zip": "ad88-1.4.280.zip",
-  "sha256": "67a8894b92852fe5757c9aa061a04458e1273a376fa4df8f09ee73a923fd36c5",
-  "size": 3050052,
-  "notes": "Check đơn xuất: không báo đỏ ngân hàng khi API ghi Vikki Bank cho đơn Vikki by HDBank.",
-  "date": "2026-12-21T12:27:23.054Z",
-  "sig": "eblZd2mMgTN0MwCQO8SLBIDSblxEwYkBuPekrXtkPbK57zyjA5si55-zs_21nfNrWtFQ60ty7kNJoYbx9Ku6uw"
+  "version": "1.4.281",
+  "zip": "ad88-1.4.281.zip",
+  "sha256": "e0653b529b2589a9550abfd38334433049c6349817aad0c18cbffc6d701a8e2b",
+  "size": 3051046,
+  "notes": "Bấm Chạy hoặc F5 xong, Tool tự vào Thanh toán tài chính và chạy tiếp.",
+  "date": "2026-12-22T07:45:04.693Z",
+  "sig": "w7st_M44ChEsa2eUDwQqXH-Dp8SWmgt0TtPYKIIuKcjQxLihNpgz49W-PgYX_z3eaCgOm9PggMDzl2IjC-Z-5g"
 }
