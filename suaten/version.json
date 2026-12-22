@@ -1,9 +1,9 @@
 {
-  "version": "1.5.5",
-  "zip": "ad88-suaten-1.5.5.zip",
-  "sha256": "b22be6b01b4b1e5a60f1c2bba673f6aa4b3e06c9acf5519ce16714a6295b8b08",
-  "size": 63204,
-  "notes": "Chống gửi 2 lần.",
-  "date": "2026-12-21T06:51:22.456Z",
-  "sig": "jbVE4GXNJUnW6DaxcIQYwPKhOrvoI9HolkGD6as9MrG20jIres9TK58yVMjV6pkv3cbDOce_mRSMjhwK-dYhLQ"
+  "version": "1.5.6",
+  "zip": "ad88-suaten-1.5.6.zip",
+  "sha256": "e99e3e6e8cc70181ed2705c9f52a9642745fb9caccd7491dd9c938b3c87a64f4",
+  "size": 64348,
+  "notes": "Chống gửi trùng giữa nhiều máy bằng cách đọc nhóm Lark.",
+  "date": "2026-12-22T04:09:51.110Z",
+  "sig": "iZJ1wrQyPviM3jdJhnxCTPZEBBZgZRtRlUSN6qqBNM_pl4-48-a7i_tbRc46iSVQBIbyMoN63XcPOyNvV0_NrA"
 }
