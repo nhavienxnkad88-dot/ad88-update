@@ -1,9 +1,9 @@
 {
-  "version": "1.5.8",
-  "zip": "ad88-suaten-1.5.8.zip",
-  "sha256": "39b35233cd820010aadc653eb854f9e31c4be0919d017dfac408eb2907342ece",
-  "size": 65328,
-  "notes": "Đọc lại được BO sau khi BO đổi cách lưu đăng nhập.",
-  "date": "2026-12-22T10:56:29.995Z",
-  "sig": "aA1gkQG9Mmlr81tLrUzdKIm32JvIlraM54ogUcokAwiXxE-k9rxUCoTyO7cyNeuBkPkk1hfnjwCH2pH3OfwvjA"
+  "version": "1.5.9",
+  "zip": "ad88-suaten-1.5.9.zip",
+  "sha256": "1ad4a886c354acc17bbe21c8f17a2b0af6bbb6c5411e0f7e7b73aff63246592e",
+  "size": 65702,
+  "notes": "Họ tên chỉ có 1 chữ thì bỏ qua.",
+  "date": "2026-12-22T11:05:00.945Z",
+  "sig": "M4IhFq_Sxp9V6HgUZGxbqGeWvKEHpc7h0rwoPyktwOYllIaZlKVk1l60UGVNysx0I_JP9d0qLUxoFgOC_Bjnhw"
 }
