@@ -1,9 +1,9 @@
 {
-  "version": "1.5.9",
-  "zip": "ad88-suaten-1.5.9.zip",
-  "sha256": "1ad4a886c354acc17bbe21c8f17a2b0af6bbb6c5411e0f7e7b73aff63246592e",
-  "size": 65702,
-  "notes": "Họ tên chỉ có 1 chữ thì bỏ qua.",
-  "date": "2026-12-22T11:05:00.945Z",
-  "sig": "M4IhFq_Sxp9V6HgUZGxbqGeWvKEHpc7h0rwoPyktwOYllIaZlKVk1l60UGVNysx0I_JP9d0qLUxoFgOC_Bjnhw"
+  "version": "1.6.0",
+  "zip": "ad88-suaten-1.6.0.zip",
+  "sha256": "66dcf806fbd4614fe681aab70664dec6d709e88a64f93d84e116a504f4b8f1da",
+  "size": 67201,
+  "notes": "Tách tên chính xác hơn, tên lạ không đoán bừa.",
+  "date": "2026-12-23T04:08:47.180Z",
+  "sig": "-XvWHx7nIz5BSLoKWr2XhzR6hUcd6sGnlkXhEsk66CgeloTf4jV39Z3ZiRTQqkkE-9EQNjzlxF2fAhmRDdag-g"
 }
