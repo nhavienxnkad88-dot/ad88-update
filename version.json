@@ -1,9 +1,9 @@
 {
-  "version": "1.4.284",
-  "zip": "ad88-1.4.284.zip",
-  "sha256": "2b62174fd3c1cdcd3f43fb49800408f992e32d8f9b31d2c8701dbeb5297c3455",
-  "size": 3052867,
-  "notes": "F5 xong Tool tự vào Thanh toán tài chính, tự chọn Làm mới 15 giây (có bấm Xác nhận), tự Chạy.",
-  "date": "2026-12-22T12:47:01.338Z",
-  "sig": "Bph3oMef4bUNVkg0D9bkznBKGgo8zrfTZMabmtdCJNIYeNW9vnBjR4vXq8PNuvpRWGlKfI1QdYVOeMs1iN8rXQ"
+  "version": "1.4.285",
+  "zip": "ad88-1.4.285.zip",
+  "sha256": "1b4420cedc91f54c0eebe94358d952837c6ae2141f02b49a3ea047f8e2a6a4e2",
+  "size": 3052998,
+  "notes": "Sửa phần đọc số tiền của đơn USDT theo trang BO mới.",
+  "date": "2026-12-23T04:37:10.020Z",
+  "sig": "GaFE-UfO9_ux2eLntknFObwfZSYQGfzKHjG6JEUO0n-TuWwP4e7cfUO14M4XFNjcx61Nd4wsTPUwEhXUbl1Ybw"
 }
