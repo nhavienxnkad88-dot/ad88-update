@@ -1,9 +1,9 @@
 {
-  "version": "2.4.1",
-  "file": "ad88-danbieu-2.4.1.bin",
-  "sha256": "7a516c547b8c288a9a18facb1cb3773a2d5c214ce2a49aab66fa5d1b32680d22",
-  "size": 291401,
-  "notes": "Mở khung là tự kiểm tra bản mới.",
-  "date": "2026-12-24T12:30:42.428318Z",
-  "sig": "6AglzHT7YKhPMVaKH7lQPao6gH4cy1M3Eqv2wOmcyNDZ0roImGvC4GScHN8uD2kQdFuhp0d_wLKOegH-sbcoTw"
+  "version": "2.4.2",
+  "file": "ad88-danbieu-2.4.2.bin",
+  "sha256": "c7d95f36df672733ffa5c27b471b0de3834c93b04d06b38f40ce1b76a31b388a",
+  "size": 291597,
+  "notes": "Bật tự động thì chạy từ lượt kế tiếp.",
+  "date": "2026-12-24T12:33:53.782274Z",
+  "sig": "7Ug7c0R7Qpi1wQL5IZyohjrWxDGaijnKmyCxwNsBTjrIoNeN8IKH9v1rY3fos9rZHaINNkARGrdI46VPnggEmw"
 }
