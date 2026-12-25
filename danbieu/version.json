@@ -1,9 +1,9 @@
 {
-  "version": "2.4.4",
-  "file": "ad88-danbieu-2.4.4.bin",
-  "sha256": "26221b7f0562648197e801200c7521c670c5cb99d4bd03e044021bee1790f919",
-  "size": 292128,
-  "notes": "Đồng hồ khung luôn đúng giờ chuẩn, kể cả khi chỉnh giờ máy.",
-  "date": "2026-12-25T04:09:00.971386Z",
-  "sig": "g3iyFLE-wjXe6kkuSRoobp6tVxtRIcS9DQL16D8rkFFpr3XbakAabKa87cjtejmKpPL9KU4-KRq5GmshqeVTZw"
+  "version": "2.4.5",
+  "file": "ad88-danbieu-2.4.5.bin",
+  "sha256": "ee4188f87520b9187c64b122b866a249ad59537a14932d13906ba8558b02ed57",
+  "size": 295732,
+  "notes": "Đối soát sau mỗi lượt, tab Lịch sử, ẩn kết quả ngày cũ.",
+  "date": "2026-12-25T08:46:37.934757Z",
+  "sig": "-dI_tY4T5oQEwKkPFDtjQZRF1XlUOFPMyKwNZWLCDsa1zkWcc3pZMtPNwdrSWD0jCiqksf-EOhwd2ClpkCCRBA"
 }
