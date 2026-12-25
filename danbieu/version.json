@@ -1,9 +1,9 @@
 {
-  "version": "2.4.6",
-  "file": "ad88-danbieu-2.4.6.bin",
-  "sha256": "33dc24488b391dc0c8af740e9b23f2f1152540fd1079c542c05a1415da69bbe8",
-  "size": 295838,
-  "notes": "Nút Lịch sử nằm cạnh dòng kết quả.",
-  "date": "2026-12-25T08:52:49.011386Z",
-  "sig": "P312wx-gw23u59ua5yQIAqbR2lI9CR7jfLvOfqs-MP0zPytqiBRmXRPHqhFghY1bnHRpR4SgLjHK2_L_Ok0eLw"
+  "version": "2.4.7",
+  "file": "ad88-danbieu-2.4.7.bin",
+  "sha256": "b5796e0e2f5cb3654807e247d395f1eb037b46e7c6df35092895a36a0786491a",
+  "size": 296185,
+  "notes": "Sửa đối soát đọc nhầm trang nạp.",
+  "date": "2026-12-25T13:23:31.182606Z",
+  "sig": "bb-iDsAz7DNqtLh-DqAxsNgZ0YohfxEelGU3OTKBkgaz4Drabv4zYC2nWUNqwGBVcQGHlX0w2tIgZawWaVKGfQ"
 }
