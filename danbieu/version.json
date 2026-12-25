@@ -1,9 +1,9 @@
 {
-  "version": "2.4.5",
-  "file": "ad88-danbieu-2.4.5.bin",
-  "sha256": "ee4188f87520b9187c64b122b866a249ad59537a14932d13906ba8558b02ed57",
-  "size": 295732,
-  "notes": "Đối soát sau mỗi lượt, tab Lịch sử, ẩn kết quả ngày cũ.",
-  "date": "2026-12-25T08:46:37.934757Z",
-  "sig": "-dI_tY4T5oQEwKkPFDtjQZRF1XlUOFPMyKwNZWLCDsa1zkWcc3pZMtPNwdrSWD0jCiqksf-EOhwd2ClpkCCRBA"
+  "version": "2.4.6",
+  "file": "ad88-danbieu-2.4.6.bin",
+  "sha256": "33dc24488b391dc0c8af740e9b23f2f1152540fd1079c542c05a1415da69bbe8",
+  "size": 295838,
+  "notes": "Nút Lịch sử nằm cạnh dòng kết quả.",
+  "date": "2026-12-25T08:52:49.011386Z",
+  "sig": "P312wx-gw23u59ua5yQIAqbR2lI9CR7jfLvOfqs-MP0zPytqiBRmXRPHqhFghY1bnHRpR4SgLjHK2_L_Ok0eLw"
 }
