@@ -1,9 +1,9 @@
 {
-  "version": "1.4.286",
-  "zip": "ad88-1.4.286.zip",
-  "sha256": "4edf44d13613d36f142aa553dbb470555dea4c8f91582c8bc0da278d7f855edd",
-  "size": 3053687,
-  "notes": "Quản lý key từ web.",
-  "date": "2026-12-27T05:51:47.204Z",
-  "sig": "H8h6vAUUBamntIHs0Gn9V5cCIlFClJKNQk2hw7Ed0M5oLeviEPb10hKMYAEdpTF6PKmiKQZonyHJ0yg9a5ElUQ"
+  "version": "1.4.287",
+  "zip": "ad88-1.4.287.zip",
+  "sha256": "c4abcfdaf4c4a30cac6420a5dc85167bc5eca16be662411f6d2abe3d30c4cd7c",
+  "size": 3055101,
+  "notes": "Thêm nút Xin cấp key, duyệt xong tự nhận key.",
+  "date": "2026-12-27T06:15:11.020Z",
+  "sig": "oqBW6GjycbEv0ES22ZjMBQ3WI9AevFCh5Ysz-iYpCeHIpqcu1x_DXQ-6oev3Kda8ZvEyCYt6rK-wvcgpIghjIg"
 }
