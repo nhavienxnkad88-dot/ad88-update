@@ -1,9 +1,9 @@
 {
-  "version": "1.4.288",
-  "zip": "ad88-1.4.288.zip",
-  "sha256": "fea14252da43fd9db6d4bbe13fc40cee392c8c9932eaa62271a91de947f26574",
-  "size": 3055490,
-  "notes": "Mỗi máy cần xin cấp key mới: Cài đặt → Mở khóa Key → Xin cấp key.",
-  "date": "2026-12-27T06:25:58.671Z",
-  "sig": "wYYoPzIzg6C9hVpcfUvkWVvqfJ2O4PVh7BwPtES21M3sabOCeB2WeKpDfMizhjwZ8YLcctIggsCe7p0ywHh3mQ"
+  "version": "1.4.289",
+  "zip": "ad88-1.4.289.zip",
+  "sha256": "ee96954f1d1adcec0ffdf1641873fd2487e0fe36411e552da0b6d22d5438fd0b",
+  "size": 3055661,
+  "notes": "Mỗi máy cần xin cấp key mới: Cài đặt → Mở khóa Key → Xin cấp key. Cập nhật xong nhớ F5 trang BO.",
+  "date": "2026-12-27T06:35:25.862Z",
+  "sig": "cRm1_weCoGYjg4n11Hxu8aiJKogE4mpFNR5DAzjOKixdBktsrExyjMsmSsks13N0o6iZFq70qiv7Fm0RRcDa9g"
 }
