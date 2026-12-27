@@ -1,9 +1,9 @@
 {
-  "version": "1.4.285",
-  "zip": "ad88-1.4.285.zip",
-  "sha256": "1b4420cedc91f54c0eebe94358d952837c6ae2141f02b49a3ea047f8e2a6a4e2",
-  "size": 3052998,
-  "notes": "Sửa phần đọc số tiền của đơn USDT theo trang BO mới.",
-  "date": "2026-12-23T04:37:10.020Z",
-  "sig": "GaFE-UfO9_ux2eLntknFObwfZSYQGfzKHjG6JEUO0n-TuWwP4e7cfUO14M4XFNjcx61Nd4wsTPUwEhXUbl1Ybw"
+  "version": "1.4.286",
+  "zip": "ad88-1.4.286.zip",
+  "sha256": "4edf44d13613d36f142aa553dbb470555dea4c8f91582c8bc0da278d7f855edd",
+  "size": 3053687,
+  "notes": "Quản lý key từ web.",
+  "date": "2026-12-27T05:51:47.204Z",
+  "sig": "H8h6vAUUBamntIHs0Gn9V5cCIlFClJKNQk2hw7Ed0M5oLeviEPb10hKMYAEdpTF6PKmiKQZonyHJ0yg9a5ElUQ"
 }
