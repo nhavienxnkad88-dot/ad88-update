@@ -1,9 +1,9 @@
 {
-  "version": "1.4.287",
-  "zip": "ad88-1.4.287.zip",
-  "sha256": "c4abcfdaf4c4a30cac6420a5dc85167bc5eca16be662411f6d2abe3d30c4cd7c",
-  "size": 3055101,
-  "notes": "Thêm nút Xin cấp key, duyệt xong tự nhận key.",
-  "date": "2026-12-27T06:15:11.020Z",
-  "sig": "oqBW6GjycbEv0ES22ZjMBQ3WI9AevFCh5Ysz-iYpCeHIpqcu1x_DXQ-6oev3Kda8ZvEyCYt6rK-wvcgpIghjIg"
+  "version": "1.4.288",
+  "zip": "ad88-1.4.288.zip",
+  "sha256": "fea14252da43fd9db6d4bbe13fc40cee392c8c9932eaa62271a91de947f26574",
+  "size": 3055490,
+  "notes": "Mỗi máy cần xin cấp key mới: Cài đặt → Mở khóa Key → Xin cấp key.",
+  "date": "2026-12-27T06:25:58.671Z",
+  "sig": "wYYoPzIzg6C9hVpcfUvkWVvqfJ2O4PVh7BwPtES21M3sabOCeB2WeKpDfMizhjwZ8YLcctIggsCe7p0ywHh3mQ"
 }
