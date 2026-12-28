@@ -1,9 +1,9 @@
 {
-  "version": "1.4.291",
-  "zip": "ad88-1.4.291.zip",
-  "sha256": "6ff1939d0473f3c960689b1c159321a34b2baa6295293d8e7361422493cf6343",
-  "size": 3057454,
-  "notes": "Quản lý chạy/dừng từ web. Cập nhật xong nhớ F5 trang BO.",
-  "date": "2026-12-28T05:42:10.506Z",
-  "sig": "qIQu0BDuLyejmJp4s8o4-INIzKnA4aE3duWTUcwFZpowIX4NMUfyyoJvBY1mK2HyK0eJdUGS7M4uT5DE598L1g"
+  "version": "1.4.292",
+  "zip": "ad88-1.4.292.zip",
+  "sha256": "fbb983487354521c95bda4f3633bffec940e1e47902a6f0bac16bfedcdbd7efa",
+  "size": 3063298,
+  "notes": "Đơn trả vì sai thông tin: tự gửi hình và lý do lên nhóm hậu đài.",
+  "date": "2026-12-28T08:29:36.250Z",
+  "sig": "R8hJ5EqE0EKAp0zVyJMNAASkcrjWT3jhtWltfpKGV6CBNwenGOEv8mMjvNQVOuTgfQendP3OjeIF-UB1Kqgg3A"
 }
