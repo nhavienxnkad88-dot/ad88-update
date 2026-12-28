@@ -1,9 +1,9 @@
 {
-  "version": "1.4.290",
-  "zip": "ad88-1.4.290.zip",
-  "sha256": "4494c01e824317f06d8df45cbf8b61d1d15e71c012bb7959353264bc8df2c8bd",
-  "size": 3055397,
-  "notes": "Duyệt trên web là tự kích hoạt, không cần nhập key hay API. Cập nhật xong nhớ F5 trang BO.",
-  "date": "2026-12-27T06:57:22.959Z",
-  "sig": "by0W3iS6O2MBandLMOK3vdCn1y3UJyXdOJqOQEJDdMmTSZCZHW9XjZXHUl2K7W0BO_jpljLW5N7spWtMmiTotg"
+  "version": "1.4.291",
+  "zip": "ad88-1.4.291.zip",
+  "sha256": "6ff1939d0473f3c960689b1c159321a34b2baa6295293d8e7361422493cf6343",
+  "size": 3057454,
+  "notes": "Quản lý chạy/dừng từ web. Cập nhật xong nhớ F5 trang BO.",
+  "date": "2026-12-28T05:42:10.506Z",
+  "sig": "qIQu0BDuLyejmJp4s8o4-INIzKnA4aE3duWTUcwFZpowIX4NMUfyyoJvBY1mK2HyK0eJdUGS7M4uT5DE598L1g"
 }
