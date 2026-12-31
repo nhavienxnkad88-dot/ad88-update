@@ -1,9 +1,9 @@
 {
-  "version": "1.4.292",
-  "zip": "ad88-1.4.292.zip",
-  "sha256": "fbb983487354521c95bda4f3633bffec940e1e47902a6f0bac16bfedcdbd7efa",
-  "size": 3063298,
-  "notes": "Đơn trả vì sai thông tin: tự gửi hình và lý do lên nhóm hậu đài.",
-  "date": "2026-12-28T08:29:36.250Z",
-  "sig": "R8hJ5EqE0EKAp0zVyJMNAASkcrjWT3jhtWltfpKGV6CBNwenGOEv8mMjvNQVOuTgfQendP3OjeIF-UB1Kqgg3A"
+  "version": "1.4.293",
+  "zip": "ad88-1.4.293.zip",
+  "sha256": "87faa53bae988c0dad0e2d33e233abafc576926a2ae289eca6b5fabfa4fd43da",
+  "size": 3063467,
+  "notes": "Mặc định nhà thứ 3 USDT: từ 5 đến 750 USDT mỗi đơn.",
+  "date": "2026-12-31T01:04:50.709Z",
+  "sig": "ODbNkfAmq69AzWihsWNRLSNjJHxBoARHY_9e2G9jGpZGaketsUVQuRwPTlqM009bf6U8zm9DfLRaTQIr6OeL1g"
 }
