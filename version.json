@@ -1,9 +1,9 @@
 {
-  "version": "1.4.293",
-  "zip": "ad88-1.4.293.zip",
-  "sha256": "87faa53bae988c0dad0e2d33e233abafc576926a2ae289eca6b5fabfa4fd43da",
-  "size": 3063467,
-  "notes": "Mặc định nhà thứ 3 USDT: từ 5 đến 750 USDT mỗi đơn.",
-  "date": "2026-12-31T01:04:50.709Z",
-  "sig": "ODbNkfAmq69AzWihsWNRLSNjJHxBoARHY_9e2G9jGpZGaketsUVQuRwPTlqM009bf6U8zm9DfLRaTQIr6OeL1g"
+  "version": "1.4.294",
+  "zip": "ad88-1.4.294.zip",
+  "sha256": "3f9b29d089ae936f9428e957e60b35a42a63a6688ed585a30b034797175aeb5a",
+  "size": 3064436,
+  "notes": "Ngân hàng không trả thông tin khách: ghi đúng lý do Không thể truy vấn thông tin của khách hàng, không báo sai họ tên nữa.",
+  "date": "2027-01-01T18:06:34.856Z",
+  "sig": "Ys1Cfw4Eap1yUa9HF6DapRk6a-67YO-LebeVcizWTcSZcAxnc972q3FW44kG2aBMiDFjaIbb0v1NU67XwSNt-Q"
 }
